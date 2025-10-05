@@ -1,0 +1,42 @@
+.div1{
+    background-color: blue;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    position: relative;
+
+
+    animation-name: anime;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: var(100%);
+    animation-timing-function: cubic-bezier();
+    
+
+}
+@keyframes anime
+{
+0% {background-color: blue;
+top: 0;
+left: 0;}
+
+
+  25% {background-color: rgb(255, 8, 0);
+top: 0px;
+left: 200px;}  
+
+    50% {background-color: rgb(240, 4, 169);
+top: 200px;
+left: 200px;}
+
+    75% {background-color: rgb(0, 221, 11);
+top: 200px;
+left: 0;}
+
+100% {
+    background-color: blue;
+top: 0;
+left: 0;}
+}
+
+
